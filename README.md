@@ -17,10 +17,10 @@ Di aplikasi ini ada dua fitur utama yang udah sukses jalan:
 Penasaran gimana tampilannya pas di-run? Ini dia hasil screenshot aplikasinya:
 
 ### 1. Halaman Daftar Postingan  
-![Halaman Postingan](Daftar_Postingan.png)
+![Halaman Postingan](lib/assets/Daftar_Postingan.png)
 
 ### 2. Halaman Galeri Gambar 
-![Halaman Galeri Gambar](Daftar_Gambar.png)
+![Halaman Galeri Gambar](lib/assets/Daftar_Gambar.png)
 
 ## 🛠️ Cara Nge-run Aplikasinya
 
